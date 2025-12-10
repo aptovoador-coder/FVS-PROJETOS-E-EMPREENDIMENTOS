@@ -1,0 +1,7 @@
+{
+  "name": "FVS Architect - Future Vision System",
+  "description": "High-end architectural engineering and design generation tool powered by Gemini and Veo models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
